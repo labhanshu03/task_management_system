@@ -13,7 +13,7 @@ dotenv.config();
 const app = express();
 
 const PORT = process.env.PORT || 5000;
-const CLIENT_ORIGIN = process.env.CLIENT_ORIGIN || 'http://localhost:5174';
+const CLIENT_ORIGIN = process.env.CLIENT_ORIGIN || 'https://task-management-system2-ng75.onrender.com';
 
 app.use(cors({ origin: CLIENT_ORIGIN, credentials: true }));
 app.use(express.json());
