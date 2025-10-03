@@ -2,7 +2,7 @@ import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 
 const AuthContext = createContext(null)
 
-const API_URL = import.meta.env.VITE_API_URL || "https://task-management-system-1-jmfo.onrender.com"
+const API_URL = import.meta.env.VITE_API_URL || "https://task-management-system-1-jmfo.onrender.com/api"
 
 export function AuthProvider({ children }) {
   const [token, setToken] = useState(() => localStorage.getItem('token'))
